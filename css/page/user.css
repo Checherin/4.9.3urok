@@ -1,0 +1,65 @@
+/* Основной контент для пользователя */
+.user_block{
+    display: flex;
+    justify-items: center;
+    /* align-items: center; */
+    justify-content: center;
+    margin: 20px 40px;
+}
+.user_block_form{
+    background-color: #fff;
+    max-width: 550px;
+    margin: 40px;
+    box-shadow: rgba(0, 0, 0, 0.077) 10px 10px;
+    border-radius: 10px;
+}
+.user_block_form form{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    gap: 5px;
+}
+.user_block_form h2{
+    text-align: center;
+    padding: 15px 0px 0px 0px;
+}
+.user_block_form form label{
+    font-size: 26px;
+
+}
+.user_block_form form input, .user_block_form form select{
+    background-color: rgb(250, 250, 250);
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: medium;
+}
+.user_block_form form button{
+    background-color: rgb(238, 238, 238);
+    border: 1px solid gray;
+    border-radius: 8px;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-size: large;
+    cursor: pointer;
+}
+.user_block_form form button:hover{
+    background-color: rgb(220, 220, 220);
+}
+.user_block_form a {
+    color: blue;
+    text-decoration: none;
+}
+.user_block_form a:hover {
+    text-decoration: underline;
+}
+
+/* Слайдер */
+.slider img{
+    width: 400px;
+    height: 400px;
+}
+.slider{
+    margin: 40px;
+    text-align: center;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="slider" class="slider">
+                    <img src="./img/1.jpg" alt="slide1">
+                    <img src="./img/2.jpg" alt="slide2" hidden>
+                    <img src="./img/3.jpg" alt="slide3" hidden>
+                    <br>
+                    <button onclick="g(-1)">Назад</button>
+                    <button onclick="g(+1)">Вперед</button>
+                </div>
+                <script>
+                    let i = 0;
+                    let g = n =>{
+                        let a = slider.querySelectorAll('img');
+                        a[i].hidden = 1;
+                        i = (i + n + 3) % 3;
+                        a[i].hidden = 0;
+                    }
+                    setInterval(g, 3000, 1);
+                </script>
+</body>
+</html>
